@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greeting App</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="animation-container"></div>
+      <main class="card">
+        <label for="name-input" id="name-label">Enter Your Name</label>
+        <input
+          type="text"
+          id="name-input"
+          placeholder="Type your name here"
+          aria-label="Name input"
+        />
+        <button type="button" id="greet-btn">Greet</button>
+        <div id="greeting-output" aria-live="polite"></div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
